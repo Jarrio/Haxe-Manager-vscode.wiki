@@ -4,7 +4,7 @@ List of snippets currently available - type the following:
 * [accessor](#Accessor)
 * [get](#Get)
 * [set](#Set)
-* [for](#For-loop)
+* [for](#for-loop)
 * [switch](#Switch)
 * [public function](#Public-function-and-Private-function)
 * [private function](#Public-function-and-Private-function)
