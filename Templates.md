@@ -1,4 +1,4 @@
-## Activating a template
+## Activating
 
 To activate a template it's quite easy. The extension monitors when you create a new file and will prompt you for the template after you've created the file.
 
