@@ -1,3 +1,11 @@
+## Activating a template
+
+To activate a template it's quite easy. The extension monitors when you create a new file and will prompt you for the template after you've created the file.
+
+![Automatically creating a class](https://github.com/Jarrio/Haxe-Manager/blob/master/images/wiki/features/templates/CreateAClass.gif)
+
+The type of classes it will suggest in the picker will be determined by the `projectType` which is defaulted to `Haxe` to offer basic template types: Class, Typedef, Abstract, Interface and Enum. This setting can be overridden on a per project basis by changing the setting `hxmanager.projectType` in the workspace `settings.json` file.
+
 ## Available:
 
 * Haxe
