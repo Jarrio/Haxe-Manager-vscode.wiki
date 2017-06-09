@@ -1,4 +1,4 @@
-# Current templates available
+## Templates available
 
 * Haxe
 * Flixel
