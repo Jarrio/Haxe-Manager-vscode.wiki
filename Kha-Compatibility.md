@@ -11,8 +11,9 @@ To work with Kha with this extension we use a source. It works with up to date v
 
 There are 2 options for debuggers currently:
 - [Flash Debugger](https://marketplace.visualstudio.com/items?itemName=vshaxe.haxe-debug)
-- [Chrome Debugger](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
 
-To use the flash debugger follow the installation instructions on the extension/git page and add `project.addDefine('fda');` to your `khafile.js` and debug as normal.
+To use the flash debugger follow the installation instructions on the extension/git page and add `project.addDefine('fda');` to the `khafile.js` and debug as normal.
+
+- [Chrome Debugger](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
 
 To debug using the chrome debugger just install the chrome extension and it should work straight away 
