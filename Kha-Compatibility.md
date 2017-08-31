@@ -21,6 +21,6 @@ To use the flash debugger add `project.addDefine('fda');` to the `khafile.js`. I
 
 - [Chrome Debugger](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
 
-To debug using the chrome debugger just install the chrome extension and it should work straight away 
+To debug using the chrome debugger just install the chrome extension. Currently there's an [issue](https://github.com/Jarrio/Haxe-Manager/issues/12) which requires you to press the `Play` button twice to trigger the browser to open. I haven't spent any time looking into this yet, but it is still possible to use.
 
 I have attempted to get one of the 2 cpp debuggers to work with this extension but couldn't fully get things working so, for now, that's not an option.
